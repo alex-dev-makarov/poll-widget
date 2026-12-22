@@ -1,3 +1,4 @@
+A great discussion I came across on browser layer optimization: https://lnkd.in/p/dhCbhVcz
 # Embeddable Poll Widget
 
 A poll that any third-party site can embed with one `<script>` tag. React widget, REST API, PostgreSQL as the source of truth, Redis as a read cache.
